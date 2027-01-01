@@ -11,11 +11,19 @@
 - The place you are looking at is part of the web address, so you can go back or share it
 - "Use your position" jumps to where you are now
 
+## See it at work
+
+<picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset=".github/film-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset=".github/film-still.webp"><source media="(max-width: 600px)" srcset=".github/film-phone.webp"><img src=".github/film.webp" width="100%" alt="Vishwa Bhraman. What: A travel diary on a map. Click a place, write down what you want to remember, and find it again by city or country. Why: Photos end up in a phone nobody scrolls through. A map shows where it happened. How: 1. Your trips, on one map. Every place you saved is a pin and a line in the list. 2. Click where you were. The app asks a free service which city that is. 3. Write down what you want to remember. Date, notes, done. The trip joins your list."></picture>
+
+## Who it is for
+
+<picture><source media="(max-width: 600px)" srcset=".github/use-phone.svg"><img src=".github/use.svg" width="100%" alt="Who it is for. Somebody who travels and forgets the name of that one café. Two people planning a trip who send each other a place as a link. A React developer who wants to see a map and the address bar work together."></picture>
+
 ## How it works
 
 A click on the map becomes a memory with a name.
 
-<a href=".github/flow.svg"><picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Vishwa Bhraman works: Click the map, then Into the address, then Which city is it, then Date and notes, then Your trips, then Pins and lists"></picture></a>
+<picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Vishwa Bhraman works: Click the map, then Into the address, then Which city is it, then Date and notes, then Your trips, then Pins and lists. One example, A night in Rome: 1. A click on the map. 2. ?lat=41.9&lng=12.5 is in the address now. 3. A free service says: Rome, Italy. 4. “Gelato at midnight, next to the Pantheon.” 5. The trip is in your list. 6. A new pin on the map, and Italy in the list of countries."></picture>
 
 <details><summary>The same steps in words, with the files that do them</summary>
 
